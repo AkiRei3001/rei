@@ -1,0 +1,5 @@
+{"manifest_version": 2, "name": "Rei tab control", "version": "1.0",
+ "description": "Lets the voice assistant Rei open and close tabs. Does not read page content.",
+ "browser_specific_settings": {"gecko": {"id": "rei@rei"}},
+ "permissions": ["tabs", "sessions", "nativeMessaging"],
+ "background": {"scripts": ["background.js"]}}

@@ -1,0 +1,17 @@
+# From the official Arch repositories
+python
+python-gobject
+vte3
+libsoup3
+wireplumber
+libpulse
+libnotify
+wl-clipboard
+ydotool
+curl
+ttf-jetbrains-mono-nerd
+noto-fonts-cjk
+gnome-shell-extension-dash-to-panel
+gnome-shell-extension-appindicator
+orchis-theme
+# Optional, from the AUR: pear-desktop-bin (YouTube Music, for the vinyl player) and zen-browser-bin

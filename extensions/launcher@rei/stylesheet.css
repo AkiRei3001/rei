@@ -1,0 +1,62 @@
+/* Colours from the wallpaper: charcoal, orange to pink */
+.secki {
+  background-color: rgba(26, 26, 28, 0.97);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 22px;
+  padding: 14px 16px 12px 16px;
+  box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.45);
+}
+.secki-sekme {
+  padding: 4px 8px;
+  height: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.5);
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  transition-duration: 180ms;
+}
+.secki-sekme:hover { color: rgba(255, 255, 255, 0.8); }
+.secki-sekme:checked { color: #ffffff; }
+.secki-cizgi {
+  border-radius: 1px;
+  background-gradient-direction: horizontal;
+  background-gradient-start: #f2762e;
+  background-gradient-end: #f0306a;
+}
+.secki-sahne { margin-top: 10px; }
+.secki-hucre {
+  border-radius: 16px;
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  transition-duration: 160ms;
+}
+.secki-hucre:selected { background-color: rgba(255, 255, 255, 0.07); }
+.secki-hucre:active { background-color: rgba(255, 255, 255, 0.11); }
+.secki-ad {
+  max-width: 88px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.78);
+}
+.secki-hucre:selected .secki-ad { color: #ffffff; }
+.secki-nokta { width: 4px; height: 4px; border-radius: 2px; margin-top: 3px; background-color: #f0504c; }
+.secki-ara {
+  margin-top: 8px;
+  padding: 4px 6px;
+  min-height: 0;
+  font-size: 13px;
+  color: #ffffff;
+  caret-color: #f0504c;
+  selection-background-color: rgba(240, 80, 76, 0.5);
+  background-color: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+.secki-ara StLabel.hint-text { color: rgba(255, 255, 255, 0.45); }
+.secki-buyutec { icon-size: 14px; color: rgba(255, 255, 255, 0.45); padding-right: 8px; }
+.secki-bos { text-align: center; font-size: 13px; color: rgba(255, 255, 255, 0.55); }

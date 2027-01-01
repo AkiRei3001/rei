@@ -1,0 +1,2 @@
+<schemalist><schema id="org.gnome.shell.extensions.rei-launcher" path="/org/gnome/shell/extensions/rei-launcher/">
+<key name="claude-window" type="as"><default><![CDATA[['<Super>c']]]></default><summary>Show or hide the Claude window</summary></key></schema></schemalist>

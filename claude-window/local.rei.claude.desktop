@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Claude
+Comment=A chat that continues where you left off
+Exec=@HOME@/.local/share/rei-claude-window/window.py
+Icon=@HOME@/.local/share/rei-claude-window/icon.svg
+Terminal=false
+Categories=Network;InstantMessaging;
+Keywords=claude;assistant;chat;terminal;ai;
+StartupWMClass=local.rei.claude
+StartupNotify=true

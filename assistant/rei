@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Rei helper commands
+D=~/.local/share/rei; PY=$D/venv/bin/python
+case "$1" in
+  key)     mkdir -p -m 700 ~/.config/rei; read -rsp "Paste your Gemini API key (hidden), then press Enter: " a; echo
+           [ -n "$a" ] || { echo "Empty, nothing saved."; exit 1; }
+           (umask 077; printf '%s' "$a" > ~/.config/rei/gemini.key); echo "Saved."; systemctl --user restart rei; echo "Rei restarted.";;
+  voices)  W="$XDG_RUNTIME_DIR/rei-voice.wav"
+           for i in 1 2 3 4 5; do echo "F$i"; (cd "$D" && "$PY" -W ignore -c "import sys; from speech import Ses; Ses(sys.argv[1]).kaydet('Hi, I am Rei. How do I sound?', sys.argv[2], 'en')" "F$i" "$W") && pw-play "$W"; done
+           rm -f "$W"; echo "To choose one: rei voice F3";;
+  voice)   [[ "$2" =~ ^F[1-5]$ ]] || { echo "Choose F1 to F5"; exit 1; }
+           (cd "$D" && "$PY" -c "import memory,sys; memory.ayarla('ses', sys.argv[1])" "$2") && systemctl --user restart rei && echo "Voice: $2";;
+  learn)   systemctl --user stop rei; trap 'systemctl --user start rei' EXIT
+           cd "$D" && "$PY" -W ignore assistant.py --learn;;
+  forget)  rm -f "$D"/voice_print.npz*; systemctl --user restart rei; echo "Voice print deleted. Rei listens to everyone now.";;
+  on)      rm -f ~/.config/rei/off; touch "$XDG_RUNTIME_DIR/rei-quiet"; systemctl --user start rei;;
+  off)     touch ~/.config/rei/off; systemctl --user stop rei;;      # stays off after a restart
+  demo)    exec "$D/demo.py" "${2:-3}";;
+  log)     journalctl --user -u rei -b -o cat -f -n 30;;
+  *)       if [ -n "$1" ]; then cd "$D" && exec "$PY" -W ignore assistant.py --text "$*"; fi
+           echo "rei key | voices | voice F1-F5 | learn | forget | on | off | log | demo | \"typed command\"";;
+esac

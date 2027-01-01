@@ -1,0 +1,1 @@
+{"name": "Rei", "base": "dark", "overrides": {"claude": "#f2643c", "claudeShimmer": "#f58fb4", "promptBorder": "#6b4a50", "permission": "#f0709a", "suggestion": "#f2a05a", "autoAccept": "#e0709a", "bashBorder": "#f0306a"}}

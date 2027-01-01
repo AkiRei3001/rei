@@ -1,0 +1,22 @@
+[Unit]
+Description=Rei voice assistant
+PartOf=graphical-session.target
+After=graphical-session.target pipewire.service wireplumber.service
+# Does not start at login if it was turned off with the panel button
+ConditionPathExists=!%h/.config/rei/off
+
+[Service]
+Type=notify
+NotifyAccess=main
+WorkingDirectory=%h/.local/share/rei
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONWARNINGS=ignore
+ExecStart=%h/.local/share/rei/venv/bin/python assistant.py
+# Apps opened by the assistant stay open when it restarts
+KillMode=process
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

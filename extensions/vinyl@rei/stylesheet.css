@@ -1,0 +1,15 @@
+.plak-kok { border-radius: 26px; }
+.plak-kok.ustte { background-color: rgba(18, 18, 20, 0.38); border: 1px solid rgba(255, 255, 255, 0.06); }
+.plak-disk { border-radius: 999px; background-color: #0c0c0e; padding: 0; border: none; box-shadow: 0 6px 34px 0 rgba(0, 0, 0, 0.6); }
+.plak-kapak { border-radius: 999px; background-size: cover; background-color: #1c1c20; }
+.plak-perde { border-radius: 999px; background-color: rgba(10, 10, 12, 0.5); }
+.plak-tus { border-radius: 999px; padding: 9px; color: #ffffff; background-color: transparent; border: none; box-shadow: none; transition-duration: 150ms; }
+.plak-tus:hover { background-color: rgba(255, 255, 255, 0.18); }
+.plak-tus.ana { padding: 13px; background-color: rgba(255, 255, 255, 0.16); }
+.plak-tus.ana:hover { background-color: rgba(255, 255, 255, 0.28); }
+.plak-sarki { padding: 0; background-color: transparent; border: none; box-shadow: none; }
+.plak-kucuk { border-radius: 9px; background-size: cover; background-color: #2a2a2e; }
+.plak-ufak { border-radius: 10px; padding: 7px; color: rgba(255, 255, 255, 0.75); background-color: rgba(40, 40, 44, 0.85); border: none; box-shadow: none; transition-duration: 150ms; }
+.plak-ufak:hover { color: #ffffff; background-color: rgba(70, 70, 76, 0.95); }
+.plak-ufak:checked { color: #f0306a; }
+.plak-mini { border-radius: 999px; background-size: cover; width: 18px; height: 18px; border: 1px solid rgba(255, 255, 255, 0.35); }

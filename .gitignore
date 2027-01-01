@@ -1,0 +1,18 @@
+# Personal data must never enter the repository
+memory.json*
+voice_print*
+*.key
+*.npz
+*.npy
+*.wav
+models/
+venv/
+work/
+voices/
+session
+size.json
+__pycache__/
+*.pyc
+gschemas.compiled
+*.xpi
+*.part

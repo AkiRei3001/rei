@@ -1,0 +1,12 @@
+{
+ "uuid": "launcher@rei",
+ "name": "Launcher",
+ "description": "A small app picker with categories instead of a full-screen list.",
+ "shell-version": [
+  "50",
+  "51",
+  "52"
+ ],
+ "version": 1,
+ "settings-schema": "org.gnome.shell.extensions.rei-launcher"
+}
